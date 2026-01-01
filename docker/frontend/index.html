@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arpit Dhiman | System & DevOps Engineer</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+/* ---- SAME DESIGN (UNCHANGED) ---- */
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;}
+:root{--primary:#4a6fa5;--secondary:#166088;--accent:#ff7e5f;--dark:#333;--gray:#6c757d;--shadow:0 5px 15px rgba(0,0,0,.1);}
+body{background:#f5f7fa;color:var(--dark);}
+.container{max-width:1200px;margin:auto;padding:0 20px;}
+header{background:#fff;box-shadow:var(--shadow);position:sticky;top:0;z-index:100;}
+.navbar{display:flex;justify-content:space-between;align-items:center;padding:20px 0;}
+.logo{font-size:28px;font-weight:700;color:var(--primary);text-decoration:none;}
+.logo span{color:var(--accent);}
+.nav-links{display:flex;list-style:none;}
+.nav-links li{margin-left:30px;}
+.nav-links a{text-decoration:none;color:var(--dark);font-weight:600;}
+.menu-btn{display:none;font-size:24px;background:none;border:none;color:var(--primary);}
+.hero{padding:100px 0;background:linear-gradient(135deg,#f5f7fa,#c3cfe2);}
+.hero-content{display:flex;align-items:center;justify-content:space-between;}
+.hero-text{flex:1;padding-right:40px;}
+.hero-text h1{font-size:48px;color:var(--secondary);}
+.hero-text h2{font-size:28px;color:var(--primary);}
+.hero-text p{font-size:18px;color:var(--gray);margin:20px 0;}
+.profile-img{width:320px;height:320px;border-radius:50%;border:10px solid #fff;box-shadow:var(--shadow);}
+.btn{padding:12px 30px;background:var(--accent);color:#fff;border-radius:30px;text-decoration:none;border:none;cursor:pointer;}
+section{padding:80px 0;}
+.section-title{text-align:center;margin-bottom:50px;}
+.section-title h2{font-size:36px;color:var(--secondary);}
+.about-content{display:flex;gap:50px;}
+.skill-bar{height:10px;background:#ddd;border-radius:5px;}
+.skill-percentage{height:100%;background:var(--accent);}
+.timeline{max-width:800px;margin:auto;}
+.timeline-content{background:#fff;padding:20px;border-radius:10px;box-shadow:var(--shadow);}
+.contact-content{display:flex;gap:50px;}
+.form-group{margin-bottom:20px;}
+input,textarea{width:100%;padding:15px;border:1px solid #ddd;border-radius:5px;}
+footer{background:var(--secondary);color:#fff;text-align:center;padding:40px 0;}
+.social-links a{color:#fff;margin:0 10px;font-size:18px;}
+@media(max-width:900px){.hero-content,.about-content,.contact-content{flex-direction:column;}.menu-btn{display:block;}}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<nav class="navbar">
+<a class="logo">Arpit<span>Dhiman</span></a>
+<ul class="nav-links">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+<button class="menu-btn"><i class="fas fa-bars"></i></button>
+</nav>
+</div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+<div class="container hero-content">
+<div class="hero-text">
+<h1>Hi, I'm Arpit Dhiman</h1>
+<h2>System & DevOps Engineer</h2>
+<p>
+System & DevOps Engineer with strong experience in Linux servers,
+cloud platforms, Docker, Kubernetes, CI/CD pipelines, and automation.
+Focused on building scalable, secure, and reliable infrastructure.
+</p>
+<a href="#contact" class="btn">Get In Touch</a>
+</div>
+<img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d" class="profile-img">
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<div class="container">
+<div class="section-title"><h2>About Me</h2></div>
+<div class="about-content">
+<div>
+<p>
+I started my career as an IT Support and Network Engineer, working on
+Linux servers, enterprise networking, and troubleshooting production systems.
+</p>
+<p>
+I later transitioned into DevOps, focusing on automation, containerization,
+CI/CD pipelines, and cloud infrastructure using AWS, Azure, and GCP.
+</p>
+<p>
+I have worked with organizations like IDBI Bank, HDFC Bank,
+SISL Infotech, and Aycom Business Solution.
+</p>
+</div>
+<div>
+<p>Linux & Server Administration</p>
+<div class="skill-bar"><div class="skill-percentage" style="width:95%"></div></div><br>
+<p>Docker & Kubernetes</p>
+<div class="skill-bar"><div class="skill-percentage" style="width:90%"></div></div><br>
+<p>CI/CD & Automation</p>
+<div class="skill-bar"><div class="skill-percentage" style="width:88%"></div></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+<div class="container">
+<div class="section-title"><h2>Experience</h2></div>
+
+<div class="timeline">
+<div class="timeline-content">
+<h3>System & DevOps Engineer</h3>
+<p><b>2022 – Present</b></p>
+<p>Managing Linux servers, Kubernetes clusters, Docker containers,
+CI/CD pipelines, cloud infrastructure, and automation.</p>
+</div><br>
+
+<div class="timeline-content">
+<h3>IT Associate – SISL Infotech</h3>
+<p><b>2020 – 2022</b></p>
+<p>Managed Linux & Windows servers, Active Directory,
+firewalls, routers, VLANs, and enterprise IT operations.</p>
+</div><br>
+
+<div class="timeline-content">
+<h3>Network Support Engineer – HDFC Bank</h3>
+<p><b>2019 – 2020</b></p>
+<p>Supported banking network infrastructure, switches, routers,
+and production troubleshooting.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<div class="container">
+<div class="section-title"><h2>Contact Me</h2></div>
+
+<div class="contact-content">
+<div>
+<p><b>Location:</b> India</p>
+<p><b>Email:</b> arpit.dhiman@example.com</p>
+</div>
+
+<div>
+<form id="contactForm">
+<div class="form-group"><input type="text" placeholder="Your Name" required></div>
+<div class="form-group"><input type="email" placeholder="Your Email" required></div>
+<div class="form-group"><input type="text" placeholder="Subject" required></div>
+<div class="form-group"><textarea placeholder="Your Message" required></textarea></div>
+<button class="btn">Send Message</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="container">
+<div class="social-links">
+<a href="#"><i class="fab fa-linkedin"></i></a>
+<a href="#"><i class="fab fa-github"></i></a>
+</div>
+<p>© 2026 Arpit Dhiman</p>
+</div>
+</footer>
+
+<!-- JSON FORM SUBMISSION -->
+<script>
+document.getElementById("contactForm").addEventListener("submit", async function(e){
+e.preventDefault();
+
+const data={
+name:this.querySelector('input[placeholder="Your Name"]').value,
+email:this.querySelector('input[type="email"]').value,
+subject:this.querySelector('input[placeholder="Subject"]').value,
+message:this.querySelector('textarea').value
+};
+
+try{
+const res=await fetch("http://localhost:8000/contact",{
+method:"POST",
+headers:{"Content-Type":"application/json"},
+body:JSON.stringify(data)
+});
+if(res.ok){alert("Message sent successfully");this.reset();}
+else{alert("Error sending message");}
+}catch(err){alert("Backend not reachable");}
+});
+</script>
+
+</body>
+</html>
+

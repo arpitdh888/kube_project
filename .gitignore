@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Docker
+*.log
+
+# Kubernetes secrets
+*secret*.yaml
+
+# IDE
+.vscode/
+.idea/
+
